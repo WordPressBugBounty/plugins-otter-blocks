@@ -30,7 +30,7 @@ class Main {
 	 */
 	public function init() {
 		if ( ! defined( 'THEMEISLE_BLOCKS_VERSION' ) ) {
-			define( 'THEMEISLE_BLOCKS_VERSION', '3.2.12' );
+			define( 'THEMEISLE_BLOCKS_VERSION', '3.2.13' );
 		}
 
 		add_action( 'init', array( $this, 'autoload_classes' ), 9 );
