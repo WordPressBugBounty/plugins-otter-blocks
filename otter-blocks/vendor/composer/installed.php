@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'codeinwp/otter-blocks',
-        'pretty_version' => '3.2.13',
-        'version' => '3.2.13.0',
+        'pretty_version' => '3.2.14',
+        'version' => '3.2.14.0',
         'reference' => null,
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
@@ -11,8 +11,8 @@
     ),
     'versions' => array(
         'codeinwp/otter-blocks' => array(
-            'pretty_version' => '3.2.13',
-            'version' => '3.2.13.0',
+            'pretty_version' => '3.2.14',
+            'version' => '3.2.14.0',
             'reference' => null,
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
