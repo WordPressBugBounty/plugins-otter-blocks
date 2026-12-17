@@ -424,6 +424,7 @@ return array(
     'ThemeIsle\\GutenbergBlocks\\Render\\Form_Nonce_Block' => $baseDir . '/inc/render/class-form-nonce-block.php',
     'ThemeIsle\\GutenbergBlocks\\Render\\Google_Map_Block' => $baseDir . '/inc/render/class-google-map-block.php',
     'ThemeIsle\\GutenbergBlocks\\Render\\Leaflet_Map_Block' => $baseDir . '/inc/render/class-leaflet-map-block.php',
+    'ThemeIsle\\GutenbergBlocks\\Render\\Lottie_Block' => $baseDir . '/inc/render/class-lottie-block.php',
     'ThemeIsle\\GutenbergBlocks\\Render\\Masonry_Variant' => $baseDir . '/inc/render/class-masonry-variant.php',
     'ThemeIsle\\GutenbergBlocks\\Render\\Plugin_Card_Block' => $baseDir . '/inc/render/class-plugin-card-block.php',
     'ThemeIsle\\GutenbergBlocks\\Render\\Posts_Grid_Block' => $baseDir . '/inc/render/class-posts-grid-block.php',
